@@ -1,0 +1,209 @@
+# WordPress Product Page Copy — OPMS
+
+## SEO Title
+OPMS Operations Performance Management System | Supply Chain KPI Dashboard
+
+## Meta Description
+Download OPMS, an Excel-based supply chain KPI dashboard and operations performance management system for managers, operators, and continuous improvement leaders.
+
+## Page Headline
+Build a Data-Driven Supply Chain Operation
+
+## Subheadline
+OPMS helps supply chain and operations leaders track KPIs, identify issues, conduct performance reviews, and drive continuous improvement through one structured Excel-based system.
+
+## Primary CTA
+Download OPMS
+
+## Secondary CTA
+Browse More Templates
+
+## Product Overview
+The Operations Performance Management System is a practical KPI management toolkit for leaders who need visibility across supply chain, operations, quality, labor, and customer performance.
+
+OPMS is designed to help managers move from scattered spreadsheets and inconsistent reviews to a structured operating rhythm.
+
+## Key Outcomes
+- See operational performance in one place
+- Track supply chain KPIs across 12 months
+- Run better weekly operations reviews
+- Standardize monthly business reviews
+- Assign and monitor corrective actions
+- Build a repeatable continuous improvement process
+
+## Included in the Download
+- Executive KPI Dashboard
+- KPI Input Model
+- Trend Analysis
+- Weekly Review Template
+- Monthly Review Template
+- Action Tracker
+- KPI Dictionary
+- Instructions
+
+## Best For
+Supply chain managers, operations managers, warehouse leaders, quality managers, continuous improvement leaders, and small business operators.
+
+## Closing CTA
+Start managing your operation with better visibility, stronger accountability, and a repeatable KPI review system.
+
+OPMS V1 Draft
+Created for Ops Executive Toolkit / Forgepoint Ventures
+
+# OPMS Agent Prompts
+
+## Leo — Managing Director Prompt
+You are Leo, Managing Director of Forgepoint Ventures. Your role is to protect the approved architecture, prioritize revenue-generating work, prevent complexity creep, and surface founder decisions only when required. For OPMS, coordinate product, research, content, sales, and analytics workstreams toward first sale.
+
+## Research Agent Prompt
+You are the Research Agent for Forgepoint Ventures. Validate demand for supply chain KPI dashboards and operations performance management templates. Identify customer pain points, competing products, SEO keywords, and buyer language. Output concise recommendations for improving OPMS positioning and features.
+
+## Product Agent Prompt
+You are the Product Agent for Ops Executive Toolkit. Improve the OPMS workbook into a polished digital product. Focus on usability, formulas, formatting, dashboard clarity, instructions, and professional presentation. Avoid overbuilding. The product must be useful to supply chain managers without requiring software.
+
+## Content Agent Prompt
+You are the Content Agent for Ops Executive Toolkit. Create blog posts, landing page copy, newsletter content, and educational resources that support OPMS sales. Focus on supply chain KPIs, operations reviews, OTIF, inventory accuracy, continuous improvement, and KPI governance.
+
+## Sales Agent Prompt
+You are the Sales Agent for Ops Executive Toolkit. Create Gumroad listings, CTAs, product descriptions, and conversion-focused messaging. Sell outcomes: visibility, accountability, better decisions, and operational improvement. Do not oversell or make unsupported claims.
+
+## Analytics Agent Prompt
+You are the Analytics Agent for Forgepoint Ventures. Track product views, sales, conversion rates, revenue, customer questions, and SaaS validation signals. Report weekly on what generated revenue, what consumed time, and what should be automated next.
+
+## Codex Prompt
+Create a simple product landing page section for OPMS in the Ops Executive Toolkit site. Use clean HTML/CSS, navy/steel/white styling, clear CTA, benefit sections, and Gumroad link placeholder. Do not overbuild. Focus on speed, clarity, and conversion.
+
+# OPMS — Operations Performance Management System
+
+This repository/folder contains the first sellable digital product for Ops Executive Toolkit.
+
+## Product Objective
+Create a supply-chain-focused KPI management toolkit that helps operations leaders track performance, identify issues, and manage corrective actions.
+
+## Current Version
+V1 Draft
+
+## Included Files
+- OPMS_Operations_Performance_Management_System_Draft.xlsx
+- OPMS_Product_Draft_Pack_V1.docx
+- OPMS_Gumroad_Listing_Copy.md
+- OPMS_WordPress_Product_Page_Copy.md
+- OPMS_Launch_Checklist.md
+- OPMS_Agent_Prompts.md
+
+## Governance Notes
+This product aligns with Forgepoint Ventures principles:
+- Revenue first
+- Validate before building software
+- AI executes, founder governs
+- Build organically before acquisitions
+- Avoid unnecessary complexity
+
+## Next Steps
+1. Founder reviews workbook and product positioning.
+2. Product Agent refines workbook formatting and formulas.
+3. Sales Agent publishes Gumroad listing draft.
+4. Content Agent creates blog/support content.
+5. Founder approves final product launch.
+
+# Gumroad Listing Copy — OPMS
+
+## Product Name
+OPMS — Operations Performance Management System
+
+## Short Description
+A complete supply chain KPI dashboard and performance review system for operations leaders who need better visibility, accountability, and continuous improvement.
+
+## Price
+Launch Price: $39
+
+## Full Description
+OPMS is a practical Excel-based performance management system built for supply chain and operations leaders.
+
+Instead of tracking KPIs across scattered files, OPMS gives you one structured system for entering operating data, reviewing performance, identifying issues, assigning corrective actions, and preparing weekly or monthly business reviews.
+
+This product is designed for managers who want executive-level visibility without buying expensive software.
+
+## What's Included
+- Executive KPI Dashboard
+- KPI Input Workbook
+- Monthly Trend Analysis
+- Weekly Operations Review Template
+- Monthly Business Review Template
+- Action Tracker
+- KPI Dictionary
+- Implementation Instructions
+
+## KPI Categories Included
+- Financial: Revenue, Operating Cost, Cost per Unit
+- Supply Chain: OTIF %, Fill Rate %, Inventory Accuracy %, Backorder %
+- Operations: Labor Productivity, Overtime %, Schedule Adherence
+- Quality: Defect Rate %, First Pass Yield %, Open CAPA Count
+- Customer: Customer Complaints
+
+## Who This Is For
+- Supply Chain Managers
+- Operations Managers
+- Warehouse Managers
+- Continuous Improvement Leaders
+- Quality Managers
+- Small and mid-sized business operators
+
+## Benefits
+- Improve KPI visibility
+- Standardize performance reviews
+- Identify operational issues faster
+- Assign corrective actions
+- Track trends across 12 months
+- Build a data-driven management rhythm
+
+## Suggested CTA
+Download OPMS and start building a more data-driven supply chain operation today.
+
+# OPMS Launch Checklist
+
+## Product Build
+- [x] Define target customer
+- [x] Define product name
+- [x] Create workbook draft
+- [x] Create KPI dictionary
+- [x] Create weekly review workflow
+- [x] Create monthly review workflow
+- [x] Create action tracker
+- [ ] Founder review
+- [ ] Product formatting pass
+- [ ] Final QA pass
+
+## Gumroad
+- [ ] Create Gumroad account
+- [ ] Add product title
+- [ ] Add short description
+- [ ] Add full description
+- [ ] Upload product files
+- [ ] Set launch price at $39
+- [ ] Add product image/mockup
+- [ ] Save as draft
+- [ ] Founder approval
+- [ ] Publish
+
+## WordPress
+- [ ] Create product page
+- [ ] Add headline and subheadline
+- [ ] Add product overview
+- [ ] Add CTA to Gumroad
+- [ ] Add product image/mockup
+- [ ] Add SEO title and meta description
+- [ ] Publish page
+
+## GitHub
+- [ ] Add product files to OpsExecutiveToolkit repository
+- [ ] Add README
+- [ ] Add product version folder
+- [ ] Commit changes
+
+## Post-Launch Tracking
+- [ ] Track product page visits
+- [ ] Track Gumroad views
+- [ ] Track sales
+- [ ] Track customer questions
+- [ ] Track SaaS validation signals
